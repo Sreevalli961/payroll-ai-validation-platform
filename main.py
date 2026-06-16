@@ -1,22 +1,11 @@
-from agents.discovery_agent import run as discovery
-from agents.research_agent import run as research
-from agents.qa_agent import run as qa
-from agents.validation_agent import run as validation
+from dotenv import load_dotenv
+import os
 
-request = "I worked 12 overtime hours but was paid only 8."
+load_dotenv()
 
-print("\n=== DISCOVERY AGENT ===")
-task = discovery(request)
-print(task)
+api_key = os.getenv("OPENAI_API_KEY")
 
-print("\n=== RESEARCH AGENT ===")
-research_data = research()
-print(research_data)
-
-print("\n=== QA AGENT ===")
-qa_result = qa(research_data)
-print(qa_result)
-
-print("\n=== VALIDATION AGENT ===")
-validation_result = validation(qa_result)
-print(validation_result)
+if api_key:
+    print("OpenAI configuration loaded successfully")
+else:
+    print("OpenAI configuration missing")
