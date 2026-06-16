@@ -27,3 +27,36 @@ This project demonstrates concepts relevant to enterprise Azure AI solutions:
 - Golden dataset evaluation
 - Regression detection
 - Human-in-the-loop review
+
+## Architecture
+
+User Request
+↓
+Discovery Agent
+↓
+Research Agent
+↓
+QA Agent
+↓
+Validation Agent
+↓
+Decision
+
+## Technologies
+
+- Python
+- OpenAI SDK
+- Structured Outputs
+- JSON Schema
+- GitHub
+- Environment Variables
+- Multi-Agent Architecture
+
+## Future Enhancements
+
+- Azure OpenAI
+- Azure Functions
+- Azure AI Search
+- Microsoft Fabric
+- Application Insights
+- Azure DevOps
