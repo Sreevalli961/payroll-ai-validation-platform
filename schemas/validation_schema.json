@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "passed": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "failed_checks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommended_action": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "passed",
+    "confidence",
+    "failed_checks",
+    "recommended_action"
+  ]
+}

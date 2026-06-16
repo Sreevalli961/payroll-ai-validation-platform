@@ -16,3 +16,14 @@ A multi-agent AI workflow inspired by enterprise payroll systems.
 - Payroll validation
 - Evaluation concepts
 - Golden datasets
+
+## Azure AI Mapping
+
+This project demonstrates concepts relevant to enterprise Azure AI solutions:
+
+- Multi-agent architecture
+- Structured outputs
+- Validation workflows
+- Golden dataset evaluation
+- Regression detection
+- Human-in-the-loop review

@@ -1,0 +1,10 @@
+[
+  {
+    "scenario": "Employee worked 12 overtime hours",
+    "expected_action": "escalate"
+  },
+  {
+    "scenario": "Employee worked 4 overtime hours",
+    "expected_action": "approve"
+  }
+]
